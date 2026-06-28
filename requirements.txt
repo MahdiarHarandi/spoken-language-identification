@@ -1,0 +1,15 @@
+# --- Audio features ---
+librosa
+soundfile
+
+# --- ML / data ---
+scikit-learn
+pandas
+numpy
+pyarrow
+
+# --- Viz / utils ---
+matplotlib
+tqdm
+joblib
+umap-learn
